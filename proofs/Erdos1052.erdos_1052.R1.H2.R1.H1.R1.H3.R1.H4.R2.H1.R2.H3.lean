@@ -957,7 +957,7 @@ end FreiMass
 
 
 
-/-! The finite interval cover for six repeated odd primes. -/
+/- The finite interval cover for six repeated odd primes. -/
 namespace FreiMass
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 2000000 in
@@ -7131,7 +7131,7 @@ theorem two {S : Finset ℕ} (data : BoxData S 5 (52900000/100000000))
 
 end FreiMass
 
-/-! Valuation and incidence bounds at five for the six-prime cover. -/
+/- Valuation and incidence bounds at five for the six-prime cover. -/
 
 namespace FreiMass
 open Finset
